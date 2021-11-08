@@ -37,7 +37,7 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 
 *To be replaced by a link to the students own text file*  
 
-[Tests Stage 1](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/Tests01.txt)
+[Tests Stage 1](https://github.com/BNU-Comp-Narinder-Kaur/BlueJ-Part-A/blob/master/app211-enrollments/tests/tests1.txt)
 
 ## New Requirements
 1. A new class called Module and create a suitable constructor
@@ -66,7 +66,7 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 
 *To be replaced by links to the students own text files*        
 
-[Tests Stage 1](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/Tests02.txt)
+[Tests Stage 1](https://github.com/BNU-Comp-Narinder-Kaur/BlueJ-Part-A/blob/master/app211-enrollments/tests/tests1.txt)
 [Tests Stage 2](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/Tests02.txt)
 
 ## BlueJ UML Design
