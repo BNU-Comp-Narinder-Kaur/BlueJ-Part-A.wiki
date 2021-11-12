@@ -87,8 +87,10 @@ The text file should be stored in the repository, and a link to that file added 
 
 <em>To be added by the student</em>
 
-[Link to the Terminal Window Tests Stage 1](https://github.com/BNU-Comp-Narinder-Kaur/BlueJ-Part-A/blob/master/app212-grades/tests/gradestest01.txt) (https://github.com/BNU-Comp-Narinder-Kaur/BlueJ-Part-A/blob/master/app212-grades/tests/grades.screenshot.PNG)     
-[Link to the Terminal Window Tests Stage 2](https://github.com/BNU-Comp-Narinder-Kaur/BlueJ-Part-A/blob/master/app212-grades/tests/gradestest02.txt) (https://github.com/BNU-Comp-Narinder-Kaur/BlueJ-Part-A/blob/master/app212-grades/tests/grades%20screenshot%20text2.PNG )
+[Link to the Terminal Window Tests Stage 1](https://github.com/BNU-Comp-Narinder-Kaur/BlueJ-Part-A/blob/master/app212-grades/tests/gradestest01.txt) !! 
+ ![First screenshort](https://github.com/BNU-Comp-Narinder-Kaur/BlueJ-Part-A/blob/master/app212-grades/tests/grades.screenshot.PNG)     
+[Link to the Terminal Window Tests Stage 2](https://github.com/BNU-Comp-Narinder-Kaur/BlueJ-Part-A/blob/master/app212-grades/tests/gradestest02.txt) ! ! 
+ ![second screenshort](https://github.com/BNU-Comp-Narinder-Kaur/BlueJ-Part-A/blob/master/app212-grades/tests/grades%20screenshot%20text2.PNG )
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
